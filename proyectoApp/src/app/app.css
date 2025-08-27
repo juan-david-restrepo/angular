@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+    position: relative;
+    height: 750px;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/proyectoApp/src/assets/header.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);         /* Aquí está el difuminado */
+    z-index: 1;
+}
+
+header .content {
+    position: relative;
+    z-index: 2;                /* Asegura que el contenido esté encima del fondo */
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+h1{
+    font-size: 70px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* x, y, blur, color */
+}
+
+.primer-parrafo{
+    text-align: center;
+    width: 60%;
+    font-size: 25px;
+     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* x, y, blur, color */
+}
+
+.primer-boton{
+    background-color: rgb(78, 196, 196);
+    color: white;
+    border: none;
+    height: 44px;
+    width: 160px;
+    border-radius: 22px;
+}
+
+/* segunda seccion */
+
+.primera-seccion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+
+.cabeza-segunda-seccion{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0px 0px 0px ;
+}
+
+
+.primer-h2{
+    font-size: 35px;
+    color: #414242;
+}
+
+.segundo-h2{
+    font-size: 55px;
+    color: #414242;
+}
+
+.raya{
+    width: 100px;              /* Largo de la línea */
+    height: 2px;               /* Grosor de la línea */
+    background-color: #858788; /* Color */
+    margin: 10px 0;   
+}
+
+.cont{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 180px;
+    
+}
+.cont img{
+    width: 120px;
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+}
+
+.grupo p{
+    text-align: center;
+    width: 300px;
+    color: #707172;
+    font-size: 20px;
+}
+
+h3{
+    font-size: 30px;
+    color: #707172;
+}
+
+.raya-pequeña{
+    width: 200px;              /* Largo de la línea */
+    height: 2px;               /* Grosor de la línea */
+    background-color: #858788; /* Color */
+    margin: 10px 
+}
+
+.more{
+    background-color: rgb(78, 196, 196);
+    color: white;
+    border: none;
+    height: 44px;
+    width: 160px;
+    border-radius: 22px;
+    margin: 0px 0px 50px 0px;
+
+}
+
+/* segunda seccion */
+
+.segunda-seccion{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.imagen-seccion2{
+    width: 900px;
+}
+
+.cont-seccion2{
+    background-image: url(/proyectoApp/src/assets/fondo.jpg);
+    height: 630px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.h2-segunda-seccion{
+    color: white;
+    font-size: 70px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* x, y, blur, color */
+}
+
+.parrafo-1{
+    color: white;
+    font-size: 25px;
+    width: 80%;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* x, y, blur, color */
+}
+
+.parrafo-2{
+    color: white;
+    font-size: 18px;
+    width: 80%;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* x, y, blur, color */
+}
+
+.our{
+    color: white;
+    border-color: white;
+    background: none;
+    height: 44px;
+    width: 160px;
+    border-radius: 22px;
+    font-size: 16px;
+}
+
+/* footer */
+footer{
+    background-color: #414242;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    gap: 12px;
+    color: white;
+}
+
+
+
+
